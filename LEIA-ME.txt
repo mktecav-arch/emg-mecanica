@@ -1,0 +1,15 @@
+EMG MECÂNICA AUTOMOTIVA — PACOTE NETLIFY
+
+Arquivos desta pasta:
+- index.html      -> Aplicativo completo (já com a logo embutida e responsivo)
+- logo.png        -> Logo oficial EMG Mecânica (ícone Android e iPhone)
+- manifest.json   -> Configuração de app instalável em tela cheia (PWA)
+- sw.js           -> Service Worker para instalação como aplicativo
+
+Como publicar:
+1. Descompacte este ZIP para obter a pasta emg-mecanica-netlify.
+2. Acesse https://app.netlify.com/drop e arraste a pasta para lá.
+3. Abra o link .netlify.app gerado, clique em "Conectar Planilha" e cole a URL /exec do seu Google Apps Script.
+4. No celular:
+   - Android (Chrome): menu (⋮) -> Instalar app / Adicionar à tela inicial.
+   - iPhone (Safari): Compartilhar -> Adicionar à Tela de Início.
